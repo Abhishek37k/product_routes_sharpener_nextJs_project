@@ -19,8 +19,38 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
+      <body
+        className={`${geistSans.variable} ${geistMono.variable}`}
+        style={{
+          minHeight: "100vh",
+          display: "flex",
+          flexDirection: "column",
+          margin: 0,
+        }}
+      >
+        <header
+          style={{
+            backgroundColor: "lightgreen",
+            padding: "10px",
+            fontWeight: "bold",
+            fontSize: "24px",
+            textAlign: "center",
+          }}
+        >
+          My Website
+        </header>
+     <main style={{ flex: 1 }}>{children}</main>
+
+        <footer
+          style={{
+            textAlign: "center",
+            padding: "20px",
+            marginTop: "20px",
+            backgroundColor: "#f0f0f0",
+          }}
+        >
+          Copyright © 2025 My Website
+        </footer>
       </body>
     </html>
   );
